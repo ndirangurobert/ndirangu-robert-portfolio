@@ -52,13 +52,30 @@ body:before{background-image:linear-gradient(rgba(218,185,139,.11) 1px,transpare
 .hint,footer{color:#c1ad91}
 @media(max-width:680px){.project-image{width:88px;height:74px;flex-basis:88px}}
 
+
+/* Continuous vertical reading layout */
+.stage{display:block;padding:8px 0 24px}
+.book{display:flex;flex-direction:column;gap:22px;width:min(900px,100%);min-height:0;filter:drop-shadow(0 16px 24px #0005);transform:none}
+.book:before{display:none}
+.sheet,.sheet.left,.sheet.right{display:block!important;grid-column:auto;grid-row:auto;min-height:0;border-radius:15px!important;box-shadow:0 12px 26px #0002!important;padding:clamp(24px,4vw,48px);overflow:hidden}
+.sheet-content{min-height:420px}
+.sheet.cover{min-height:500px}
+.sheet .folio{margin-top:26px}
+@media(max-width:680px){
+ .book{gap:16px}
+ .sheet,.sheet.left,.sheet.right{display:block!important;min-height:0;padding:24px 21px}
+ .sheet-content{min-height:0}
+ .sheet.cover{min-height:450px}
+ .cover-photo{height:230px}
+}
+
 </style>
 </head>
 <body>
 <header><div class="brand"><div class="brand-mark">NR</div><div>NDIRANGU ROBERT<small>PERSONAL DIGITAL PORTFOLIO</small></div></div><div class="top-note">Technology • Networks • Innovation</div></header>
 <main>
-<div class="intro"><div class="eyebrow">A portfolio in chapters</div><h1>Explore My Work & Skills</h1><p>Turn the pages to discover my interests, technical learning and projects.</p></div>
-<section class="stage" aria-label="Digital portfolio book">
+<div class="intro"><div class="eyebrow">Personal portfolio</div><h1>Explore My Work & Skills</h1><p>Scroll down to discover my background, technical interests and projects.</p></div>
+<section class="stage" aria-label="Scrolling digital portfolio">
 <div class="book" id="book">
 <article class="sheet left cover active"><div class="sheet-content"><div class="page-tag">Personal portfolio · 2026</div><h2>Ndirangu<br>Robert</h2><p>Building practical skills in networking, structured cabling, web development and information technology.</p><img class="cover-photo" src="WhatsApp%20Image%202026-11-10%20at%2016.34.44.jpeg" alt="Ndirangu Robert wearing the black suit"><div class="cover-foot">Curiosity into capability · One page at a time</div><div class="folio"><span>Welcome</span><span>01</span></div></div></article>
 <article class="sheet right"><div class="sheet-content"><div class="page-tag">Chapter 02 · Introduction</div><h2>About Me</h2><p>I am an IT learner with a strong interest in computer networks, digital systems and practical technology solutions. I enjoy learning by building, testing and improving real-world projects.</p><p>My focus is on developing useful technical skills, understanding how systems work and growing into a capable IT professional.</p><img class="about-photo" src="WhatsApp%20Image%202026-11-10%20at%2016.34.44.jpeg" alt="Ndirangu Robert in a grey sweater"><h3>Areas I am developing</h3><div class="feature-list"><div class="feature"><strong>Practical problem-solving</strong><span>Learning to investigate issues and work through solutions step by step.</span></div><div class="feature"><strong>Continuous learning</strong><span>Developing my knowledge through coursework, practice and personal projects.</span></div><div class="feature"><strong>Technology with purpose</strong><span>Creating systems that help people and organisations manage everyday work.</span></div></div><div class="folio"><span>About me</span><span>02</span></div></div></article>
@@ -70,54 +87,9 @@ body:before{background-image:linear-gradient(rgba(218,185,139,.11) 1px,transpare
 <article class="sheet right"><div class="sheet-content"><div class="page-tag">Chapter 08 · Let's connect</div><h2>Contact</h2><p>For collaboration, project discussions or professional enquiries, you can reach me through the contacts below.</p><a class="contact-link" href="mailto:ndirangurobert50@gmail.com"><b>EMAIL</b> ndirangurobert50@gmail.com</a><a class="contact-link" href="tel:+254712756916"><b>PHONE</b> 0712 756 916</a><a class="contact-link" href="https://wa.me/254712756916" target="_blank" rel="noopener"><b>WHATSAPP</b> Chat on WhatsApp</a><a class="contact-link" href="https://github.com/ndirangurobert" target="_blank" rel="noopener"><b>GITHUB</b> github.com/ndirangurobert</a><div style="margin-top:auto;padding-top:20px"><h3>Thank you for visiting</h3><p style="font-size:12px">Learning, building and moving forward through technology.</p></div><div class="folio"><span>Get in touch</span><span>08</span></div></div></article>
 </div>
 </section>
-<div class="controls"><button class="control" id="prev" type="button" aria-label="Previous page">← Previous</button><span class="counter" id="counter" aria-live="polite">Page 1 of 8</span><button class="control" id="next" type="button" aria-label="Next page">Next →</button></div>
-<nav class="chapters" id="chapters" aria-label="Portfolio chapters"></nav>
-<div class="hint">Use the buttons, chapter links or your keyboard arrow keys to turn the pages.</div>
+
 </main>
 <footer>© <span id="year"></span> Ndirangu Robert · Personal digital portfolio</footer>
-<script>
-(() => {
- const pages = [...document.querySelectorAll('.sheet')];
- const chapters = ['Cover','About','Networking','Structured cabling','Web development','IT support','Projects','Contact'];
- const nav = document.getElementById('chapters');
- const counter = document.getElementById('counter');
- const prev = document.getElementById('prev');
- const next = document.getElementById('next');
- let current = 0;
- chapters.forEach((name,index) => {
-   const button = document.createElement('button');
-   button.type = 'button'; button.className = 'chapter'; button.textContent = name;
-   button.addEventListener('click', () => show(index));
-   nav.appendChild(button);
- });
- const buttons = [...nav.querySelectorAll('button')];
- function show(index) {
-   current = Math.max(0,Math.min(pages.length-1,index));
-   pages.forEach((page,i) => {
-     page.classList.toggle('active',i===current);
-     page.style.display = window.matchMedia('(max-width: 680px)').matches ? (i===current?'block':'none') : 'block';
-     if (window.matchMedia('(max-width: 680px)').matches) page.classList.toggle('active',i===current);
-   });
-   if (!window.matchMedia('(max-width: 680px)').matches) {
-     pages.forEach((page,i)=>page.style.display='block');
-     pages.forEach((page,i)=>page.style.opacity=(i===current || i===current+1)?'1':'.38');
-     pages.forEach((page,i)=>page.style.transform=(i===current || i===current+1)?'':'scale(.985)');
-     pages.forEach((page,i)=>page.style.filter=(i===current || i===current+1)?'':'grayscale(.25)');
-   }
-   counter.textContent = 'Page ' + (current+1) + ' of ' + pages.length;
-   prev.disabled = current===0; next.disabled = current===pages.length-1;
-   buttons.forEach((b,i)=>b.classList.toggle('active',i===current));
- }
- prev.addEventListener('click',()=>show(current-1));
- next.addEventListener('click',()=>show(current+1));
- document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
- let touchX=0;
- document.getElementById('book').addEventListener('touchstart',e=>{touchX=e.changedTouches[0].screenX},{passive:true});
- document.getElementById('book').addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>55)show(current+(dx<0?1:-1))},{passive:true});
- window.addEventListener('resize',()=>show(current));
- document.getElementById('year').textContent=new Date().getFullYear();
- show(0);
-})();
-</script>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>

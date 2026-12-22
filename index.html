@@ -21,37 +21,37 @@ footer{width:min(1160px,94vw);margin:0 auto;padding:0 0 25px;text-align:center;c
 
 .work-image{display:block;width:100%;height:132px;object-fit:cover;border-radius:11px;margin:12px 0 14px;border:1px solid #d3b994;box-shadow:0 6px 16px #4b35251a}.work-image+ h3{margin-top:10px}@media(max-width:680px){.work-image{height:150px}}
 
-/* Warm charcoal, cocoa and antique-gold visual theme */
-:root{--navy:#292521;--blue:#604633;--bright:#c18a52;--cyan:#e0bd83;--paper:#f3eadc;--ink:#302820;--muted:#77695a}
-body{color:#f5eee4;background:radial-gradient(ellipse at 18% 15%,#5a4636 0,transparent 36%),radial-gradient(ellipse at 85% 85%,#40352b 0,transparent 40%),linear-gradient(135deg,#171513,#302820 55%,#1d1916)}
-body:before{background-image:linear-gradient(rgba(218,185,139,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(218,185,139,.11) 1px,transparent 1px)}
-.brand-mark{border-color:#c99b62;color:#e0bd83;box-shadow:0 0 22px #c18a5240}
-.brand small,.top-note{color:#d2c0a8}
-.eyebrow{color:#e0bd83}.intro p{color:#d2c0a8}
-.book:before{background:linear-gradient(90deg,#211b17,#a58a68 48%,#211b17)}
-.sheet{background:linear-gradient(135deg,#f7f0e5,#eadcc8);color:#302820}
-.sheet h2{color:#382c22}.sheet p{color:#685847}.sheet h3{color:#795638}
-.page-tag{color:#93683e}
-.cover{background:radial-gradient(circle at 75% 25%,#806044 0,transparent 36%),linear-gradient(145deg,#211c18,#49372a 65%,#28221d);color:#fff8ef}
-.cover h2{color:#fff8ef}.cover p{color:#e6d8c6}.cover .page-tag{color:#e0bd83}
-.cover-foot{color:#d3b58e}
-.about-photo{border-color:#d2b58d;box-shadow:0 7px 18px #4b352522}
-.pill{border-color:#d3b994;background:#f0e4d2;color:#694c31}
-.feature{border-left-color:#a97846;background:#efe3d2}
-.feature strong{color:#63462c}.feature span{color:#756451}
-.project{display:flex;align-items:center;gap:13px;padding:10px;border-color:#d7c5aa;background:#f8f2e8}
+/* Blue, white and black visual theme */
+:root{--navy:#050b16;--blue:#123d78;--bright:#3d8cff;--cyan:#9bd5ff;--paper:#f5f8ff;--ink:#101827;--muted:#64748b}
+body{color:#f5f8ff;background:radial-gradient(ellipse at 18% 15%,#174b89 0,transparent 36%),radial-gradient(ellipse at 85% 85%,#102b52 0,transparent 40%),linear-gradient(135deg,#03060d,#0a1930 55%,#02050a)}
+body:before{background-image:linear-gradient(rgba(125,180,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(125,180,255,.12) 1px,transparent 1px)}
+.brand-mark{border-color:#75baff;color:#a8dcff;box-shadow:0 0 22px #258cff44}
+.brand small,.top-note{color:#b6c9e3}.eyebrow{color:#9bd5ff}.intro p{color:#c0cee2}
+.book:before{background:linear-gradient(90deg,#070e1b,#91a9c8 48%,#070e1b)}
+.sheet{background:linear-gradient(135deg,#fff,#edf3fc);color:#101827}
+.sheet h2{color:#102d55}.sheet p{color:#485b75}.sheet h3{color:#1d5795}.page-tag{color:#2876c3}
+.cover{background:radial-gradient(circle at 75% 25%,#2675c8 0,transparent 36%),linear-gradient(145deg,#050d1d,#123d78 65%,#071326);color:#fff}
+.cover h2{color:#fff}.cover p{color:#d3e5fa}.cover .page-tag{color:#a9ddff}.cover-foot{color:#c1d9f5}
+.about-photo{border-color:#c8d9ef;box-shadow:0 7px 18px #102d5533}
+.pill{border-color:#c8d9ef;background:#edf5ff;color:#20558c}
+.feature{border-left-color:#3488df;background:#eaf3ff}.feature strong{color:#123d70}.feature span{color:#5a6f8d}
+.project{display:flex;align-items:center;gap:13px;padding:10px;border-color:#d5e2f2;background:#f8fbff}
 .project-image{width:104px;height:78px;flex:0 0 104px;object-fit:cover;border-radius:8px}
-.project-copy{min-width:0}.project strong{color:#68482d}.project span{color:#756451}
-.contact-link{color:#68482d;border-color:#d7c5aa;background:#f8f2e8}
-.contact-link b{color:#8b765e}
-.folio{color:#9a876f}
-.control{border-color:#b58a5c;background:#49372a;color:#fff7eb}
-.control:hover{background:#725237}
-.counter{color:#e0d0b9}.chapter{background:#ffffff0d;border-color:#ffffff30;color:#e2d3bf}
-.chapter.active{background:#9a6c40;color:#fff;border-color:#dfbb86}
-.hint,footer{color:#c1ad91}
+.project-copy{min-width:0}.project strong{color:#164b82}.project span{color:#5b6f89}
+.contact-link{color:#164c86;border-color:#d4e3f5;background:#f8fbff}.contact-link b{color:#6c829f}
+.folio{color:#8293aa}
+.control{border-color:#5797d2;background:#0c2d57;color:#eff8ff}.control:hover{background:#155194}
+.counter{color:#c4d5eb}.chapter{background:#ffffff0d;border-color:#ffffff30;color:#d0def0}
+.chapter.active{background:#1a68ad;color:#fff;border-color:#77caff}
+.hint,footer{color:#a9bfdc}
 @media(max-width:680px){.project-image{width:88px;height:74px;flex-basis:88px}}
-
+/* Click-to-enlarge image viewer */
+img{cursor:zoom-in}
+.image-viewer{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(0,5,15,.92);backdrop-filter:blur(8px)}
+.image-viewer.open{display:flex}
+.image-viewer img{max-width:min(94vw,1200px);max-height:86vh;width:auto;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 20px 70px #000b;cursor:default}
+.image-viewer button{position:absolute;top:18px;right:22px;width:44px;height:44px;border:1px solid #ffffff66;border-radius:50%;background:#102b52;color:white;font-size:28px;cursor:pointer}
+.image-viewer .viewer-caption{position:absolute;bottom:16px;left:20px;right:20px;text-align:center;color:#e7f1ff;font-size:13px}
 
 /* Continuous vertical reading layout */
 .stage{display:block;padding:8px 0 24px}
@@ -91,5 +91,9 @@ body:before{background-image:linear-gradient(rgba(218,185,139,.11) 1px,transpare
 </main>
 <footer>© <span id="year"></span> Ndirangu Robert · Personal digital portfolio</footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="Expanded image viewer"><button type="button" id="closeImageViewer" aria-label="Close image viewer">&times;</button><img id="expandedImage" alt=""><div class="viewer-caption" id="imageCaption"></div></div>
+<script>
+(()=>{const viewer=document.getElementById('imageViewer');const large=document.getElementById('expandedImage');const caption=document.getElementById('imageCaption');const close=()=>{viewer.classList.remove('open');large.removeAttribute('src');};document.querySelectorAll('img').forEach(img=>{img.addEventListener('click',()=>{large.src=img.currentSrc||img.src;large.alt=img.alt||'Expanded portfolio image';caption.textContent=img.alt||'';viewer.classList.add('open');});});document.getElementById('closeImageViewer').addEventListener('click',close);viewer.addEventListener('click',e=>{if(e.target===viewer)close();});document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});})();
+</script>
 </body>
 </html>

@@ -324,6 +324,39 @@ footer{width:min(1320px,92vw);color:#fff;font-size:14px;padding:24px 0;text-shad
 .sheet.cover .cover-foot,
 .sheet.cover .folio{ text-shadow:0 2px 10px rgba(0,0,0,.8) }
 
+
+/* Section-by-section visual themes: subtle imagery with readable content */
+.sheet:not(.cover){background-size:cover;background-repeat:no-repeat;background-position:center}
+#about{
+ background-image:linear-gradient(110deg,rgba(250,252,253,.96),rgba(250,252,253,.87)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85');
+}
+#networking{
+ background-image:linear-gradient(110deg,rgba(246,249,251,.94),rgba(246,249,251,.84)),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=85');
+}
+#cabling{
+ background-image:linear-gradient(110deg,rgba(250,249,246,.95),rgba(250,249,246,.86)),url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=2000&q=85');
+}
+#web-development{
+ background-image:linear-gradient(110deg,rgba(247,250,252,.95),rgba(247,250,252,.85)),url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=2000&q=85');
+}
+#it-support{
+ background-image:linear-gradient(110deg,rgba(248,249,247,.95),rgba(248,249,247,.86)),url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=2000&q=85');
+}
+#projects{
+ background-image:linear-gradient(110deg,rgba(249,250,251,.95),rgba(249,250,251,.86)),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=85');
+}
+#contact{
+ background-image:linear-gradient(110deg,rgba(247,249,250,.95),rgba(247,249,250,.86)),url('https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?auto=format&fit=crop&w=2000&q=85');
+}
+.sheet:not(.cover) .sheet-content{position:relative;z-index:1}
+.sheet:not(.cover) .feature,.sheet:not(.cover) .project,.sheet:not(.cover) .contact-link{
+ background-color:rgba(255,255,255,.92);
+ backdrop-filter:blur(3px);
+}
+@media(max-width:760px){
+ .sheet:not(.cover){background-position:center;background-attachment:scroll}
+}
+
 </style>
 </head>
 <body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#071b3b">
+<meta name="theme-color" content="#202326">
 <meta name="description" content="Ndirangu Robert — networking, structured cabling, web development and IT projects.">
 <title>Ndirangu Robert | Digital Portfolio</title>
 <style>
@@ -129,6 +129,30 @@ img:focus-visible{outline:3px solid #6d777e;outline-offset:4px}
  .work-image{height:165px}
  .project-image{width:92px;height:76px;flex-basis:92px}
  .back-to-top{right:12px;bottom:12px;padding:9px 12px}
+}
+
+
+/* Clear technology-manager photography: brighter, visible background */
+body{
+ color:#f7f8f9;
+ background-color:#111416;
+ background-image:linear-gradient(rgba(9,12,14,.34),rgba(9,12,14,.43)),url('https://dcyx7s8p6voho.cloudfront.net/landing/hero/6a3d2c2cd994a65e18d2abef/1782393924135_fc4e5f8d.webp');
+ background-position:center center;
+ background-size:cover;
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+}
+body:before{opacity:.035}
+.sheet.cover{
+ background-image:linear-gradient(90deg,rgba(10,12,14,.62),rgba(10,12,14,.20)),url('https://dcyx7s8p6voho.cloudfront.net/landing/hero/6a3d2c2cd994a65e18d2abef/1782393924135_fc4e5f8d.webp');
+ background-position:center 42%;
+ background-size:cover;
+ background-repeat:no-repeat;
+}
+.cover h2,.cover p,.cover .page-tag,.cover-foot{text-shadow:0 2px 12px rgba(0,0,0,.55)}
+@media(max-width:680px){
+ body{background-attachment:scroll;background-position:center top}
+ .sheet.cover{background-position:58% center}
 }
 
 </style>
